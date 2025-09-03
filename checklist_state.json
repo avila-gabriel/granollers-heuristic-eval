@@ -1,0 +1,366 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "principle": "1. Visibility and system state",
+      "text": "Does the application include a visible title page, section or site?",
+      "answer": "Yes"
+    },
+    {
+      "id": 3,
+      "principle": "1. Visibility and system state",
+      "text": "Does the user always know where it is located?",
+      "answer": "Yes"
+    },
+    {
+      "id": 5,
+      "principle": "1. Visibility and system state",
+      "text": "Does the user always know what the system or application is doing?",
+      "answer": "Yes"
+    },
+    {
+      "id": 7,
+      "principle": "1. Visibility and system state",
+      "text": "Are the links clearly defined?",
+      "answer": "Yes"
+    },
+    {
+      "id": 9,
+      "principle": "1. Visibility and system state",
+      "text": "Can all actions be visualized directly? (No other actions are required)",
+      "answer": "Yes"
+    },
+    {
+      "id": 6,
+      "principle": "2. Connection to the real world, metaphors & human objects",
+      "text": "Does information appear in a logical order for the user?",
+      "answer": "Yes"
+    },
+    {
+      "id": 8,
+      "principle": "2. Connection to the real world, metaphors & human objects",
+      "text": "Does the design of the icons correspond to everyday objects?",
+      "answer": "Yes"
+    },
+    {
+      "id": 10,
+      "principle": "2. Connection to the real world, metaphors & human objects",
+      "text": "Does every icon do the action that you expect?",
+      "answer": "Yes"
+    },
+    {
+      "id": 12,
+      "principle": "2. Connection to the real world, metaphors & human objects",
+      "text": "Does the system use phrases and concepts familiar to the user?",
+      "answer": "Yes"
+    },
+    {
+      "id": 10,
+      "principle": "3. User control and freedom",
+      "text": "Is there a link to come back to initial state or homepage?",
+      "answer": "Yes"
+    },
+    {
+      "id": 12,
+      "principle": "3. User control and freedom",
+      "text": "Are the functions “undo” and “re-do” implemented?",
+      "answer": "NA"
+    },
+    {
+      "id": 14,
+      "principle": "3. User control and freedom",
+      "text": "Is it easy to come back to an earlier state of the application?",
+      "answer": "Yes"
+    },
+    {
+      "id": 13,
+      "principle": "4. Consistency and standards",
+      "text": "Do link labels have the same names as their destinations?",
+      "answer": "Yes"
+    },
+    {
+      "id": 15,
+      "principle": "4. Consistency and standards",
+      "text": "Do the same actions always have the same results?",
+      "answer": "Yes"
+    },
+    {
+      "id": 17,
+      "principle": "4. Consistency and standards",
+      "text": "Do the icons have the same meaning everywhere?",
+      "answer": "Yes"
+    },
+    {
+      "id": 19,
+      "principle": "4. Consistency and standards",
+      "text": "Is the information displayed consistently on every page?",
+      "answer": "Yes"
+    },
+    {
+      "id": 21,
+      "principle": "4. Consistency and standards",
+      "text": "Are the colours of the links standard? If not, are they suitable for its use?",
+      "answer": "NA"
+    },
+    {
+      "id": 23,
+      "principle": "4. Consistency and standards",
+      "text": "Do navigation elements follow the standards? (Buttons, check box, ...)",
+      "answer": "Yes"
+    },
+    {
+      "id": 19,
+      "principle": "5. Recognition rather than memory, learning & anticipation",
+      "text": "Is it easy to use the system for the first time?",
+      "answer": "Yes"
+    },
+    {
+      "id": 21,
+      "principle": "5. Recognition rather than memory, learning & anticipation",
+      "text": "Is it easy to locate information that has already been searched for before?",
+      "answer": "Yes"
+    },
+    {
+      "id": 23,
+      "principle": "5. Recognition rather than memory, learning & anticipation",
+      "text": "Can you use the system at all times without remembering previous screens?",
+      "answer": "Yes"
+    },
+    {
+      "id": 25,
+      "principle": "5. Recognition rather than memory, learning & anticipation",
+      "text": "Is all content needed for navigation or task found in the “current screen”?",
+      "answer": "Yes"
+    },
+    {
+      "id": 27,
+      "principle": "5. Recognition rather than memory, learning & anticipation",
+      "text": "Is the information organized according to logic familiar to the end user?",
+      "answer": "Yes"
+    },
+    {
+      "id": 24,
+      "principle": "6. Flexibility and efficiency of use",
+      "text": "Are there keyboard shortcuts for common actions?",
+      "answer": null
+    },
+    {
+      "id": 26,
+      "principle": "6. Flexibility and efficiency of use",
+      "text": "If there are, is it clear how to use them?",
+      "answer": null
+    },
+    {
+      "id": 28,
+      "principle": "6. Flexibility and efficiency of use",
+      "text": "Is it possible to easily perform an action done earlier?",
+      "answer": null
+    },
+    {
+      "id": 30,
+      "principle": "6. Flexibility and efficiency of use",
+      "text": "Does the design adapt to the changes of screen resolution?",
+      "answer": null
+    },
+    {
+      "id": 32,
+      "principle": "6. Flexibility and efficiency of use",
+      "text": "Is the use of accelerators visible to the normal user?",
+      "answer": null
+    },
+    {
+      "id": 34,
+      "principle": "6. Flexibility and efficiency of use",
+      "text": "Does it always keep the user busy? (without unnecessary delays)",
+      "answer": null
+    },
+    {
+      "id": 30,
+      "principle": "7. Help users recognize, diagnose and recover from errors",
+      "text": "Does it display a message before taking irreversible actions?",
+      "answer": null
+    },
+    {
+      "id": 32,
+      "principle": "7. Help users recognize, diagnose and recover from errors",
+      "text": "Are errors shown in real time?",
+      "answer": null
+    },
+    {
+      "id": 34,
+      "principle": "7. Help users recognize, diagnose and recover from errors",
+      "text": "Is the error message that appears easily interpretable?",
+      "answer": null
+    },
+    {
+      "id": 36,
+      "principle": "7. Help users recognize, diagnose and recover from errors",
+      "text": "Is some code also used to reference the error?",
+      "answer": null
+    },
+    {
+      "id": 34,
+      "principle": "8. Error prevention",
+      "text": "Does a confirmation message appear before taking the action?",
+      "answer": null
+    },
+    {
+      "id": 36,
+      "principle": "8. Error prevention",
+      "text": "Is it clear what information needs to be entered in each box on a form?",
+      "answer": null
+    },
+    {
+      "id": 38,
+      "principle": "8. Error prevention",
+      "text": "Does the search engine tolerate typos and spelling errors?",
+      "answer": null
+    },
+    {
+      "id": 37,
+      "principle": "9. Aesthetic and minimalist design",
+      "text": "Is used a design without redundancy of information?",
+      "answer": null
+    },
+    {
+      "id": 39,
+      "principle": "9. Aesthetic and minimalist design",
+      "text": "Is the information short, concise and accurate?",
+      "answer": null
+    },
+    {
+      "id": 41,
+      "principle": "9. Aesthetic and minimalist design",
+      "text": "Is each item of information different from the rest and not confused?",
+      "answer": null
+    },
+    {
+      "id": 43,
+      "principle": "9. Aesthetic and minimalist design",
+      "text": "Is the text well organized, with short sentences and quick to interpret?",
+      "answer": null
+    },
+    {
+      "id": 41,
+      "principle": "10. Help and documentation",
+      "text": "Is there the \"help\" option?",
+      "answer": null
+    },
+    {
+      "id": 43,
+      "principle": "10. Help and documentation",
+      "text": "If so, is it visible and easy to access?",
+      "answer": null
+    },
+    {
+      "id": 45,
+      "principle": "10. Help and documentation",
+      "text": "Is the help section aimed at solving problems?",
+      "answer": null
+    },
+    {
+      "id": 47,
+      "principle": "10. Help and documentation",
+      "text": "Is there a section of frequently asked questions (FAQ)?",
+      "answer": null
+    },
+    {
+      "id": 49,
+      "principle": "10. Help and documentation",
+      "text": "Is the help documentation clear, with examples?",
+      "answer": null
+    },
+    {
+      "id": 46,
+      "principle": "11. Save the state and protect the work",
+      "text": "Can users continue from a previous state (where they had previously been or from another device)?",
+      "answer": null
+    },
+    {
+      "id": 48,
+      "principle": "11. Save the state and protect the work",
+      "text": "Is \"Autosave\" implemented?",
+      "answer": null
+    },
+    {
+      "id": 50,
+      "principle": "11. Save the state and protect the work",
+      "text": "Does the system have a good response to external failures? (Power cut, internet not working, ...)",
+      "answer": null
+    },
+    {
+      "id": 49,
+      "principle": "12. Colour and readability",
+      "text": "Do the fonts have an adequate size?",
+      "answer": null
+    },
+    {
+      "id": 51,
+      "principle": "12. Colour and readability",
+      "text": "Do the fonts use colours with sufficient contrast with the background?",
+      "answer": null
+    },
+    {
+      "id": 53,
+      "principle": "12. Colour and readability",
+      "text": "Do background images or patterns allow the content to be read?",
+      "answer": null
+    },
+    {
+      "id": 55,
+      "principle": "12. Colour and readability",
+      "text": "Does it consider people with reduced vision?",
+      "answer": null
+    },
+    {
+      "id": 53,
+      "principle": "13. Autonomy",
+      "text": "Does it keep the user informed of system status?",
+      "answer": null
+    },
+    {
+      "id": 55,
+      "principle": "13. Autonomy",
+      "text": "Moreover, is the system status visible and updated?",
+      "answer": null
+    },
+    {
+      "id": 57,
+      "principle": "13. Autonomy",
+      "text": "Can the user take their own decisions? (Personalization)",
+      "answer": null
+    },
+    {
+      "id": 56,
+      "principle": "14. Defaults",
+      "text": "Does the system or device give the option to return to factory settings?",
+      "answer": null
+    },
+    {
+      "id": 58,
+      "principle": "14. Defaults",
+      "text": "If so, does it clearly indicate the consequences of the action?",
+      "answer": null
+    },
+    {
+      "id": 60,
+      "principle": "14. Defaults",
+      "text": "Is the term \"Default\" used?",
+      "answer": null
+    },
+    {
+      "id": 59,
+      "principle": "15. Latency reduction",
+      "text": "Is the execution of heavy work transparent to the user?",
+      "answer": null
+    },
+    {
+      "id": 61,
+      "principle": "15. Latency reduction",
+      "text": "While running heavy tasks, is remaining time or some animation shown?",
+      "answer": null
+    }
+  ],
+  "last_updated": "2025-09-03T22:36:42.769417500+00:00",
+  "version": 1
+}
